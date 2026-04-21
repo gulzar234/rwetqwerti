@@ -1,0 +1,6 @@
+import random
+
+# Генерация списка из 10 случайных чисел от 1 до 100
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+print(numbers)
